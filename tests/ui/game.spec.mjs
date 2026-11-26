@@ -9,6 +9,7 @@ const yourTab = (page) => page.getByRole("button", { name: "YOUR WATERS", exact:
 async function chooseMode(page, mode = "vs Person") {
   await page.goto("/");
   await page.getByRole("button", { name: mode, exact: true }).click();
+  await expect(page.getByRole("dialog", { name: "Choose your battle" })).toBeHidden();
   await expect(page.getByRole("button", { name: "START BATTLE" })).toBeEnabled();
 }
 
@@ -23,6 +24,7 @@ async function chooseKnownFleet(page) {
     document.addEventListener("dragstart", () => { window.nativeDrags += 1; });
   });
   await page.getByRole("button", { name: "vs Person", exact: true }).click();
+  await expect(page.getByRole("dialog", { name: "Choose your battle" })).toBeHidden();
 }
 
 async function dragShip(page, source, target) {

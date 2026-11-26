@@ -1,7 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap");
 
-/* Keep the existing reset; generate Safari 15-compatible utilities. */
-@tailwind utilities;
+/* Keep the existing reset while loading Tailwind theme and utilities. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@config "../tailwind.config.mjs";
 
 :root {
   color-scheme: light;

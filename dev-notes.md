@@ -39,4 +39,4 @@ Interaction ownership:
 - `app/components/boards/BattleBoard.jsx`: named interaction modes for viewing, firing, editing marks, recording incoming shots, and placing enemy ships. Pointer capture remains in `useManualShipPlacement`.
 - `app/hooks/useDialogFocus.js`: initial button focus, Tab wrapping, Escape, and focus restoration. Each dialog controls its own dismissal and timers.
 
-Run `npm run test:ui` before changing interaction behavior or the fleet CSS. Its fleet snapshots cover deployment, CPU battle, and manual battle in dual, sidebar, stacked, and compact layouts.
+Run `pnpm test:ui` before changing interaction behavior or the fleet CSS. Its fleet snapshots cover deployment, CPU battle, and manual battle in dual, sidebar, stacked, and compact layouts.

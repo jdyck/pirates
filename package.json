@@ -3,24 +3,26 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "node scripts/require-pnpm.mjs && next dev",
     "build": "next build && node scripts/build-service-worker.mjs",
     "start": "next start",
     "optimize:graphics": "node scripts/optimize-graphics.mjs",
     "test": "node --test tests/*.test.mjs",
-    "test:ui": "playwright test"
+    "test:ui": "playwright test",
+    "preinstall": "node scripts/require-pnpm.mjs"
   },
   "dependencies": {
-    "next": "^16.0.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.0",
-    "autoprefixer": "^10.6.1",
-    "postcss": "^8.5.29",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "^10.7.0",
+    "postcss": "^8.5.33",
     "sharp": "0.35.5",
-    "tailwindcss": "^3.4.19"
+    "tailwindcss": "^4.3.5"
   },
   "engines": {
     "node": ">=20.9.0"
@@ -28,8 +30,9 @@
   "browserslist": [
     "chrome >= 111",
     "edge >= 111",
-    "firefox >= 111",
-    "safari >= 15.6",
-    "ios_saf >= 15.6"
-  ]
+    "firefox >= 128",
+    "safari >= 16.4",
+    "ios_saf >= 16.4"
+  ],
+  "packageManager": "pnpm@12.23.0"
 }
