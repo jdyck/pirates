@@ -4,7 +4,7 @@ Pirates: Battle At Sea is a naval strategy game built with the Next.js App Route
 
 ## Run locally
 
-Use pnpm 12.23.0 (specified in `packageManager`); enable Corepack with `corepack enable` if needed.
+Use pnpm 12.30.1 (specified in `packageManager`); enable Corepack with `corepack enable` if needed.
 
 ```sh
 pnpm install
